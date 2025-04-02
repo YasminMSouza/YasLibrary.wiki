@@ -5,7 +5,7 @@
 
 
 ### 📚 | Tópicos
-
+|||
 |:-----:|-----------|
 | 📚 | [Home](https://github.com/YasminMSouza/YasLibrary/wiki/📚-Home)
 | 🌎 | [Variáveis, Constantes, Tipos de Dados, Conversão de Tipos, Comentários](https://github.com/YasminMSouza/YasLibrary/wiki/🌎-%7C-Variáveis,-Constantes,-Tipos-de-Dados,-Conversão-de-Tipos,-Comentários) |
