@@ -8,7 +8,7 @@
 
 | Emoji | Descrição |
 |:-----:|-----------|
-| 🌎 | Variáveis, Constantes, Tipos de Dados, Conversão de Tipos, Comentários |
+| 🌎 | [Variáveis, Constantes, Tipos de Dados, Conversão de Tipos, Comentários]() |
 | 📱 | Entrada e Saída, `print`, Interpolação de Strings |
 | 🧠 | Operadores Aritméticos, Relacionais, Lógicos, Ternário |
 | 🔍 | Condicionais (`if`, `else`, `switch`) |
