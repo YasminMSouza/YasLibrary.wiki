@@ -4,7 +4,7 @@
 
 
 
-### 📚 | Tópicos
+### Tópicos
 |||
 |:-----:|-----------|
 | 📚 | [Home](https://github.com/YasminMSouza/YasLibrary/wiki/📚-Home)
