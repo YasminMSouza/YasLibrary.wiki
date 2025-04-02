@@ -1,7 +1,6 @@
 ##  - Variáveis
 Para declarar uma váriavel precisa usar a palavra 'var'. Sempre que for armazenar um valor quer pode ser mudado durante a execução do código, deve usar 'var'. É possível declarar mais de uma variável na mesma linha.
 
-Exemplos:
 ```swift
 // Em uma única linha
 var x = 0
@@ -16,7 +15,6 @@ var string1 = "Primeira string", string2 = "Segunda string"
 ## - Constantes
 Para declarar uma constante é usada a palavra 'let'. O valor dela não pode ser alterado, quando o valor é atribuído não pode ser modificado.
 
-Exemplo:
 ```swift
 let helloWorld = "Hello world!"
 
@@ -28,14 +26,14 @@ helloWorld = "Novo valor"
 Pense nos tipos de dados como definindo a “natureza” ou “essência” dos dados. Eles dizem ao Swift como interpretar e manipular as informações. 
 
 `String`: O tipo de dados String representa informações textuais. Ele é usado para armazenar qualquer coisa que possa ser escrita ou exibida, como nomes, endereços, frases e até mesmo código.
-Exemplo:
+
 ```swift
 let name = "Yasmin"
 var message = "Olá!"
 ```
 
 `Int`: O tipo de dados Int representa números inteiros. Inteiros são usados em contadores, cálculos e para representar quantidades.
-Exemplo:
+
 ```swift
 let age = 20
 ```
@@ -50,7 +48,7 @@ let floatNumber: Float = 0.00001
 ```
 
 `Double`: É a escolha mais comum para representar números de ponto flutuante (número com virgula, decimal) em Swift. Ele usa 64 bits de memória para armazenar seu valor, é o dobro do Float.
-Exemplo:
+
 ```swift
 let doubleNumber: Double = 0.00001
 ```
