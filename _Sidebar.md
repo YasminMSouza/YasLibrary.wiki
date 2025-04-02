@@ -1,6 +1,7 @@
 
 | Emoji | Descrição |
 |:-----:|-----------|
+| 📚 | [Home](https://github.com/YasminMSouza/YasLibrary/wiki/📚-Home)
 | 🌎 | [Variáveis, Constantes, Tipos de Dados, Conversão de Tipos, Comentários](https://github.com/YasminMSouza/YasLibrary/wiki/🌎-%7C-Variáveis,-Constantes,-Tipos-de-Dados,-Conversão-de-Tipos,-Comentários) |
 | 📱 | [Entrada e Saída, print, Interpolação de Strings](https://github.com/YasminMSouza/YasLibrary/wiki/📱-%7C-Entrada-e-Sa%C3%ADda,-print,-Interpolação-de-Strings) |
 | 🧠 | [Operadores Aritméticos, Relacionais, Lógicos, Ternário](https://github.com/YasminMSouza/YasLibrary/wiki/🧠-%7C-Operadores-Aritméticos,-Relacionais,-Lógicos,-Ternário) |
