@@ -1,4 +1,5 @@
-##  - Variáveis
+
+##  - Variáveis 
 Para declarar uma váriavel precisa usar a palavra 'var'. Sempre que for armazenar um valor quer pode ser mudado durante a execução do código, deve usar 'var'. É possível declarar mais de uma variável na mesma linha.
 
 ```swift
